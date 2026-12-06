@@ -1,6 +1,6 @@
 # The Real Saint Nicholas: The Mystery Behind Santa Claus
 
-SKYY Documentaries · Episode 02 · Revised master (10:00) · English · Research closed 5 December 2026.
+SKYY Documentaries · Episode 02 · Revision 3 (10:00) · English · Research closed 5 December 2026.
 
 ## Historical and scientific sources
 
@@ -70,10 +70,11 @@ The replacement material was checked on 5 December 2026. Coastal footage is illu
 
 The individual Mixkit item pages identify the Stock Video Free License for commercial and personal end products. The footage is incorporated into the finished documentary. The supplied original stock files are for the production workspace and may not be redistributed as a stock collection.
 
-## Music in the revised master
+## Music in Revision 3
 
-Kevin MacLeod, Incompetech. The two recordings were accessed on 5 December 2026 and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They were excerpted, filtered, faded, level-adjusted under narration and synchronized to picture.
+Kevin MacLeod, Incompetech. The three recordings were accessed on 5 December 2026 and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They were excerpted, filtered, faded, level-adjusted under narration and synchronized to picture.
 
+- [Interloper](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100401) · [Publisher’s audio file](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3). The orchestral pulse accompanies the opening, sword, sea voyage and excavation sequences.
 - [Lost Time](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500032) · [Publisher’s audio file](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Time.mp3).
 - [Long note One](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100418) · [Publisher’s audio file](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20One.mp3).
 
