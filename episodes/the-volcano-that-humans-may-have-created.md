@@ -1,6 +1,26 @@
 # Episode 03 · The Volcano That Humans May Have Created
 
-SKYY Documentaries · Directed with OpenMontage · English · 4 min 01 s
+SKYY Documentaries · Directed with OpenMontage · English
+
+## Revision 2 · Archive opening and new mix
+
+Runtime 4 min 09 s. The opening and chain callback now use authentic Lusi photographs. Camera moves on these photographs were made in production. The narrative ends with a spoken coda.
+
+| Time | Photograph | Credit and terms |
+|---|---|---|
+| 00:00 | [Lusi plume, Figure 1C](https://www.nature.com/articles/s41598-021-83369-9/figures/1) | Adriano Mazzini et al. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Panel extracted, cropped and animated. |
+| 00:01 | [LUSI mud volcano, East Java, Indonesia](https://www.usgs.gov/media/images/lusi-mud-volcano-east-java-indonesia) | Tom Casadevall / USGS · Public domain. Reframed and animated. |
+| 00:03, 03:56 | [School destroyed by mud](https://commons.wikimedia.org/wiki/File:School_destroyed_by_mud.jpg) | Hugh e82 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Reframed and animated. |
+| 00:05, 03:28 | [Mud hole opening](https://commons.wikimedia.org/wiki/File:Mud_hole_opening.JPG) | Hugh e82 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Reframed and animated. |
+| 00:10 | [Lake created by mud with steaming mud flow in background](https://commons.wikimedia.org/wiki/File:Lake_created_by_mud_with_steaming_mud_flow_in_background.jpg) | Hugh e82 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Reframed and animated. |
+
+The effect and atmosphere cues listed for Revision 1 were removed. The revised soundtrack combines English dialogue and a continuous score. Track titles and terms remain Scott Buckley under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Excerpts were re-edited, crossfaded and remixed for Revision 2.
+
+- **Undertow** · 00:00–00:29, 01:10–01:56, 02:44–03:23. [Track](https://www.scottbuckley.com.au/library/undertow/)
+- **Machina** · 01:53–02:47. [Track](https://www.scottbuckley.com.au/library/machina/)
+- **Reverie** · 00:27–01:13, 03:20–04:08. [Track](https://www.scottbuckley.com.au/library/reverie/)
+
+The sections below retain the original edition’s source record. The same scientific sources apply to the revised narration.
 
 ## Scientific and reporting sources
 
