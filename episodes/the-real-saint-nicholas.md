@@ -1,6 +1,6 @@
 # The Real Saint Nicholas: The Mystery Behind Santa Claus
 
-SKYY Documentaries · Episode 02 · English · Research closed 5 December 2026.
+SKYY Documentaries · Episode 02 · Revised master (10:00) · English · Research closed 5 December 2026.
 
 ## Historical and scientific sources
 
@@ -25,9 +25,9 @@ All references below were accessed on 5 December 2026. Research sources are cite
 
 ## Original graphics, cartography, reconstruction and spoken audio
 
-- SKYY Documentaries / OpenMontage created the moving sea, reconstructions, evidence graphics, title typography and thumbnail design for this episode. The limestone chest, imagined church interior, window and gold are original Blender scenes. They illustrate the narrative. They do not reconstruct the measured geometry of the excavated coffin.
+- SKYY Documentaries / OpenMontage created the illustrated tomb reconstructions, evidence graphics, title typography and thumbnail design for this episode. The limestone chest and imagined church interior are original Blender scenes. They illustrate the narrative. They do not reconstruct the measured geometry of the excavated coffin.
 - Tom Patterson, Nathaniel Vaughn Kelso and Natural Earth contributors. Public-domain 1:50m land polygons. Accessed 5 December 2026. Coastlines were projected, cropped and labelled by the production. The line between Myra and Bari illustrates a possible passage. [Source geometry](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_land.geojson) · [Rights](https://www.naturalearthdata.com/about/terms-of-use/)
-- Hexgrad / Kokoro-82M v1.0, British male preset bm_george. Apache 2.0 weights and preset. The episode’s original English text was synthesized locally with kokoro-onnx. Accessed 5 December 2026. [Model and license](https://huggingface.co/hexgrad/Kokoro-82M) · [Voice file](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/voices/bm_george.pt) · [ONNX conversion and voice bundle](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1)
+- Hexgrad / Kokoro-82M v1.0, American male preset am_michael, the narrator used for the Black Holes film. Apache 2.0 weights and preset. The episode’s original English text was synthesized locally with kokoro-onnx. Accessed 5 December 2026. [Model and license](https://huggingface.co/hexgrad/Kokoro-82M) · [Voice file](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/voices/am_michael.pt) · [ONNX conversion and voice bundle](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1)
 - Thumbnail adapts the thirteenth-century Sinai icon and the 1881 Thomas Nast print with cropping, compositing and typography. Both are identified in the picture register below.
 
 ## Picture sources
@@ -55,78 +55,26 @@ The edit uses crops, detail enlargements, motion, color adjustments and text ove
 - **Icon of Saint Nicholas, Sinai** (sinai_icon). Unknown icon painter, Saint Catherine’s Monastery, Sinai. First half of the 13th century. A devotional image. Accessed 2026-12-05. [Source record](https://commons.wikimedia.org/wiki/File:St_Nicholas_Icon_Sinai_13th_century.jpg) · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 - **Saint Nicholas Saves a Storm-tossed Ship** (storm_gentile). Gentile da Fabriano, The Yorck Project. Quaratesi altarpiece, c. 1425. A depiction of the maritime legend. Accessed 2026-12-05. [Source record](https://commons.wikimedia.org/wiki/File:Gentile_da_Fabriano_064.jpg) · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 - **Saint Nicholas Saves the Shipwrecked** (storm_lorenzo). Lorenzo Monaco, The Yorck Project. Early fifteenth-century depiction of the maritime legend. Accessed 2026-12-05. [Source record](https://commons.wikimedia.org/wiki/File:Don_Lorenzo_Monaco_007.jpg) · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
-## Music and sound recordings
 
-All eight recordings were retrieved and checked on 5 December 2026. Musical excerpts were level-adjusted, faded and synchronized with the edit. The field recordings supply illustrative sound and Foley.
+## Additional images and coastal footage in the revised master
 
-### Lost Time
+The replacement material was checked on 5 December 2026. Coastal footage is illustrative of the sea crossing. These contemporary views do not identify the medieval ships’ route or their exact landing place.
 
-Kevin MacLeod · Incompetech · CC BY 4.0 · accessed 5 December 2026
+| Time | Work and source | Credit and terms |
+|---|---|---|
+| 03:14 and 09:35 | [Scene from the Legend of St. Nicholas](https://commons.wikimedia.org/wiki/File:Bicci_di_Lorenzo_-_Scene_from_the_Legend_of_St._Nicholas_-_2010.41_-_Indianapolis_Museum_of_Art.jpg), c. 1400–1410 | Bicci di Lorenzo, Indianapolis Museum of Art at Newfields, inv. 2010.41. Faithful reproduction of a public-domain painting. Reframed with a moving detail and a wider return. [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/) |
+| 03:18 | [Solidus of Theodosius I the Great, obverse](https://www.clevelandart.org/art/1968.52.a), AD 383–388 | Ancient Roman mint, The Cleveland Museum of Art, 1968.52.a. Comparative example of a late Roman gold coin. [Museum object and image record](https://openaccess-api.clevelandart.org/api/artworks/144177) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| 04:20 | [Rock formations in the sea in a view from above](https://mixkit.co/free-stock-video/rock-formations-in-the-sea-in-a-view-from-above-44397/) | Mixkit, item 44397. Excerpt, colour adjustment, silent source. [Mixkit Stock Video Free License](https://mixkit.co/license/#videoFree) |
+| 05:14 | [Sea waves hitting the sandy seashore](https://mixkit.co/free-stock-video/sea-waves-hitting-the-sandy-seashore-1953/) | Mixkit, item 1953. Excerpt, colour adjustment, silent source. [Mixkit Stock Video Free License](https://mixkit.co/license/#videoFree) |
+| 05:25 | [Deserted coastline, timelapse](https://mixkit.co/free-stock-video/deserted-coastline-timelapse-4214/) | Mixkit, item 4214. Excerpt, colour adjustment, silent source. [Mixkit Stock Video Free License](https://mixkit.co/license/#videoFree) |
 
-Violas, cellos and basses in a slow pulse.
+The individual Mixkit item pages identify the Stock Video Free License for commercial and personal end products. The footage is incorporated into the finished documentary. The supplied original stock files are for the production workspace and may not be redistributed as a stock collection.
 
-[Original recording page](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500032) · [Audio from the publisher](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Time.mp3) · [License](https://creativecommons.org/licenses/by/4.0/)
+## Music in the revised master
 
-### Long note One
+Kevin MacLeod, Incompetech. The two recordings were accessed on 5 December 2026 and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They were excerpted, filtered, faded, level-adjusted under narration and synchronized to picture.
 
-Kevin MacLeod · Incompetech · CC BY 4.0 · accessed 5 December 2026
+- [Lost Time](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500032) · [Publisher’s audio file](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Time.mp3).
+- [Long note One](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100418) · [Publisher’s audio file](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20One.mp3).
 
-Sustained low string writing for the forensic passages.
-
-[Original recording page](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100418) · [Audio from the publisher](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20One.mp3) · [License](https://creativecommons.org/licenses/by/4.0/)
-
-### Interloper
-
-Kevin MacLeod · Incompetech · CC BY 4.0 · accessed 5 December 2026
-
-Multi-part orchestral cue, including winds, strings and percussion.
-
-[Original recording page](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100401) · [Audio from the publisher](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3) · [License](https://creativecommons.org/licenses/by/4.0/)
-
-### Meditation Impromptu 03
-
-Kevin MacLeod · Incompetech · CC BY 4.0 · accessed 5 December 2026
-
-Solo piano for the gift tradition and later reception.
-
-[Original recording page](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100161) · [Audio from the publisher](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2003.mp3) · [License](https://creativecommons.org/licenses/by/4.0/)
-
-### Waves lapping on rocks
-
-dan.pugsley · Freesound · CC0 1.0 · accessed 5 December 2026
-
-Modern field recording from a rocky bay near Sagres, Portugal.
-
-[Original recording page](https://freesound.org/people/dan.pugsley/sounds/457956/) · [Audio from the publisher](https://cdn.freesound.org/previews/457/457956_9574372-hq.mp3) · [License](https://creativecommons.org/publicdomain/zero/1.0/)
-
-### 6 Bell Ring.WAV
-
-gsparrysound · Freesound · CC0 1.0 · accessed 5 December 2026
-
-Modern field recording of an old ship’s bell, recorded with a Zoom H8.
-
-[Original recording page](https://freesound.org/people/gsparrysound/sounds/582523/) · [Audio from the publisher](https://cdn.freesound.org/previews/582/582523_12606846-hq.mp3) · [License](https://creativecommons.org/publicdomain/zero/1.0/)
-
-### Coins.wav
-
-Rainkiljoy · Freesound · CC0 1.0 · accessed 5 December 2026
-
-Modern Foley recording of coins landing on a wooden table.
-
-[Original recording page](https://freesound.org/people/Rainkiljoy/sounds/268824/) · [Audio from the publisher](https://cdn.freesound.org/previews/268/268824_5101841-hq.mp3) · [License](https://creativecommons.org/publicdomain/zero/1.0/)
-
-### Stone rolling on stone_pestle & mortar.wav
-
-Alex_hears_things · Freesound · CC0 1.0 · accessed 5 December 2026
-
-Modern Foley recording of a stone pestle and mortar, recorded with a RØDE NTG3.
-
-[Original recording page](https://freesound.org/people/Alex_hears_things/sounds/316688/) · [Audio from the publisher](https://cdn.freesound.org/previews/316/316688_2309965-hq.mp3) · [License](https://creativecommons.org/publicdomain/zero/1.0/)
-
-### Permissions and Content ID
-
-Kevin MacLeod licenses these four recordings under CC BY 4.0. Commercial synchronization, excerpting, adaptation, and monetized YouTube use are permitted with credit. The release description names each track and creator, links to the license, and indicates editing. His catalogue is pre-registered with Content ID. The publisher asks uploaders to include attribution in the video description and describes how to release an automated claim. [Publisher’s music FAQ](https://incompetech.com/music/royalty-free/faq.html) · [Publisher’s Content ID instructions](https://incompetech.com/music/royalty-free/youtube-contentid.html) · [License terms](https://creativecommons.org/licenses/by/4.0/legalcode.en)
-
-The four individual Freesound pages identify their depositors and display the CC0 1.0 dedication. The production used the public high-quality audio files linked on each item’s share panel. The dedication covers editing, synchronization, commercial exploitation and distribution without mandatory attribution. The creator names above are supplied for traceability. The sources represent modern sound design. [CC0 legal code](https://creativecommons.org/publicdomain/zero/1.0/legalcode.en)
-
-The licensed music and public-domain sound recordings carry no exclusive Content ID rights for this production. Exclude these third-party elements from any Content ID reference supplied by the production. [YouTube Content ID eligibility](https://support.google.com/youtube/answer/2605065?hl=en)
+Keep the music attribution in the YouTube description. MacLeod describes how to release an automated Content ID claim on the publisher’s site. [Music FAQ](https://incompetech.com/music/royalty-free/faq.html) · [Content ID instructions](https://incompetech.com/music/royalty-free/youtube-contentid.html)
