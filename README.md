@@ -3,6 +3,7 @@ Research sources and media credits for SKYY Documentaries, a Mutlu Digitalworks 
 
 ## Episode sources
 
+- [The Lighthouse Where Three Men Vanished](episodes/the-lighthouse-where-three-men-vanished.md) — historical records, charts, photographs, music and sound effects with timestamps
 - [Why Are There Whale Skeletons in the Sahara?](episodes/why-are-there-whale-skeletons-in-the-sahara.md) — research, photographs, footage, music and sound effects with timestamps
 - [5 Cute Animals With Giant Prehistoric Relatives](episodes/5-cute-animals-with-giant-prehistoric-relatives.md) — research, picture credits, music and sound effects with timestamps
 - [All episode source files](episodes/)
