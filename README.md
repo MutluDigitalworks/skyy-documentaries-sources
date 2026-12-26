@@ -3,6 +3,7 @@ Research sources and media credits for SKYY Documentaries, a Mutlu Digitalworks 
 
 ## Episode sources
 
+- [The Lighthouse That Didn’t Answer · Flannan Isles, 1900 · V2](episodes/flannan-isles-pilot-v2.md) — second visual edition, historical sources, environment maps, materials and complete audio credits
 - [The Lighthouse That Didn’t Answer · Flannan Isles, 1900](episodes/flannan-isles-pilot.md) — one-minute animated pilot, investigation records, music and sound effects with timestamps
 - [The Lighthouse Where Three Men Vanished](episodes/the-lighthouse-where-three-men-vanished.md) — historical records, charts, moving footage, music and sound effects with timestamps
 - [Why Are There Whale Skeletons in the Sahara?](episodes/why-are-there-whale-skeletons-in-the-sahara.md) — research, photographs, footage, music and sound effects with timestamps
