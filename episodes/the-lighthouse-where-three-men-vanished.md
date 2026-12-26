@@ -4,7 +4,7 @@ SKYY Documentaries · Episode 03 · Mutlu Digitalworks · 06:33.18
 
 [All episodes](../README.md#episode-sources) · [Picture credits](#picture-credits) · [Music](#music) · [Recordings and effects](#recordings-and-effects)
 
-Times are measured from the first frame of the film. Each range ends at the cut or the end of the sound. Times are rounded to hundredths of a second.
+Times are measured from the first frame of the film. Picture ranges include transitions. Sound ranges end at the end of each cue. Times are rounded to hundredths of a second.
 
 ## Evidence by chapter
 
@@ -38,18 +38,39 @@ The logbook ends on 13 December. The slate gives a weather observation at 9 a.m.
 
 ## Picture credits
 
-The historical scenes are original AI-assisted illustrations made for SKYY Documentaries with OpenAI image generation. People, rooms, letters, weather and the clock face are illustrative. They do not establish appearances, handwriting or an exact time. The channel animated the light, spray, atmosphere, instruments, annotations and diagrams. The sequence at the west landing labels the proposed reconstruction. The artwork appears throughout the story, outside the two channel clips and the chart inserts.
+SKYY Documentaries animated the characters, lighthouse, boats, clothes, instruments, weather, ropes and cross-sections for this episode. The returning owl, Kip, uses the channel’s AI-assisted character artwork. The clothes, faces, rooms, handwriting, movements and clock are illustrative. The proposed throw of the ring and the returning wave show two ideas considered by Muirhead. No eyewitness account establishes the positions of the three men.
 
-The UK Hydrographic Office charts are historical reference material. The later chart shows the site after the disappearance. The markers and paths are approximate.
+### Moving footage
+
+The following present-day footage illustrates the account. The coastal shots include other locations, including Morro Bay, California. They are illustrative views and do not document the Flannan Isles incident. All clips were checked on 26 December 2026 under the [Pexels License](https://www.pexels.com/license/) and [terms of service](https://www.pexels.com/terms-of-service/). Only the picture was used. Each excerpt was trimmed, reframed to 16:9, resized for UHD, blended into the surrounding animation and, where indicated, overlaid with artwork or type. The source column gives in-points in seconds and playback speed in film order.
+
+| Time in film, including dissolves | Footage and original page | Creator and terms | Source in and speed | Use |
+|---|---|---|---|---|
+| 00:11.43–00:16.37, 01:01.42–01:06.68 | [A Person Writing with an Antique Dip Pen and Ink](https://www.pexels.com/video/a-person-writing-with-an-antique-dip-pen-and-ink-7342316/) | MART PRODUCTION · [Pexels License](https://www.pexels.com/license/) | 11 s at 1×, 22 s at 1× | Muirhead’s name over a writing hand · Date of Moore’s letter |
+| 00:26.05–00:35.82 | [Time Lapse of a Passing Rainstorm](https://www.pexels.com/video/time-lapse-of-a-passing-rainstorm-11864876/) | Scottish Skies · [Pexels License](https://www.pexels.com/license/) | 0 s at 0.92× | Animated Hesperus and waves under the storm |
+| 00:53.23–01:02.28, 05:02.72–05:14.22 | [Sea Waves Crashing on a Rocky Shore](https://www.pexels.com/video/sea-waves-crashing-on-a-rocky-shore-12079174/) | Scottish Skies · [Pexels License](https://www.pexels.com/license/) | 3 s at 1×, 34 s at 1× | Animated launch and Moore’s name over surf · Question and telescope over the receding sea |
+| 01:35.22–01:41.87 | [Close up of Male Hands Flipping Pages of an Old Book](https://www.pexels.com/video/close-up-of-male-hands-flipping-pages-of-an-old-book-11530055/) | Attila Pergel · [Pexels License](https://www.pexels.com/license/) | 3 s at 1× | Log entry date over moving pages |
+| 01:51.68–01:59.22 | [Time Lapse of a Sunset at Creachan Mor, Scotland](https://www.pexels.com/video/time-lapse-of-a-sunset-at-creachan-mor-scotland-11926243/) | Scottish Skies · [Pexels License](https://www.pexels.com/license/) | 10 s at 1× | Date over a changing sky |
+| 02:10.08–02:22.18 | [angry sea](https://www.pexels.com/video/angry-sea-19345579/) | Mr Beasley · [Pexels License](https://www.pexels.com/license/) | 2 s at 1× | Captain’s name and moving timeline |
+| 02:21.18–02:28.05 | [Moody Coastal Cliffs with Choppy Sea Waves](https://www.pexels.com/video/moody-coastal-cliffs-with-choppy-sea-waves-30810368/) | Eren Ataselim · [Pexels License](https://www.pexels.com/license/) | 0.05 s at 0.85× | Date of the superintendent’s visit |
+| 03:18.77–03:26.92, 04:26.65–04:34.50 | [Tied Rope on the Harbor](https://www.pexels.com/video/tied-rope-on-the-harbor-4812971/) | Taryn Elliott · [Pexels License](https://www.pexels.com/license/) | 0.4 s at 1×, 7.6 s at 0.75× | East landing caption over a mooring · Animated ring round the coils |
+| 03:56.48–04:01.95 | [Stormy Sea Waves Crashing on Rocky Shore](https://www.pexels.com/video/stormy-sea-waves-crashing-on-rocky-shore-31310225/) | Gylfi Gylfason · [Pexels License](https://www.pexels.com/license/) | 5 s at 1× | Breaking surf after the canvas detail |
+| 04:09.63–04:14.93 | [Drone Footage of Sea Waves Crashing on Rocks](https://www.pexels.com/video/drone-footage-of-sea-waves-crashing-on-rocks-7046547/) | Taryn Elliott · [Pexels License](https://www.pexels.com/license/) | 1.1 s at 1× | Overhead view of waves at rock level |
+| 04:33.57–04:42.50 | [An aerial view of a rocky cliff with waves crashing on it](https://www.pexels.com/video/an-aerial-view-of-a-rocky-cliff-with-waves-crashing-on-it-16784601/) | Daniel Torobekov · [Pexels License](https://www.pexels.com/license/) | 4 s at 1× | Kip and the missing box over a cliff |
+| 04:41.63–04:50.12 | [Massive wave crashing Morro Bay California](https://www.pexels.com/video/massive-wave-crashing-morro-bay-california-14410605/) | The4KTravelChannel · [Pexels License](https://www.pexels.com/license/) | 0.1 s at 0.96× | Breaking wave, left crop and reconstruction label |
+| 05:29.02–05:40.13 | [Waves on a Foggy Shore](https://www.pexels.com/video/waves-on-a-foggy-shore-6863934/) | Gylfi Gylfason · [Pexels License](https://www.pexels.com/license/) | 4 s at 1× | Tower and signal fading into mist |
+| 06:02.03–06:09.73 | [Close-Up Shot of a Flashing Light from the Lighthouse](https://www.pexels.com/video/close-up-shot-of-a-flashing-light-from-the-lighthouse-6256795/) | Neugiernase · [Pexels License](https://www.pexels.com/license/) | 2 s at 1× | Lighthouse mechanism and report date |
+
+### Historical charts
+
+The UK Hydrographic Office charts provide geographic context. The 1903 chart postdates the disappearance. The markers and paths are approximate.
 
 | Time in film | Work and source | Credit and terms | Presentation |
 |---|---|---|---|
-| 00:32.20–00:35.40, 05:20.82–05:22.70 | [Admiralty Chart 2386, Cape Wrath to the Flannan Isles (1898)](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2386_Scotland_N._Coast_Cape_Wrath_to_the_Flannan_Isles,_Published_1898.jpg) | United Kingdom Hydrographic Office · Public domain, per the linked Commons record | Cropped, resized, tinted and animated with location labels. |
-| 03:02.85–03:08.83, 03:18.77–03:21.98, 03:26.08–03:28.27 | [Admiralty Chart 3331, Flannan Isles (1903)](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_3331_Flannan_Isles,_Published_1903.jpg) | United Kingdom Hydrographic Office · Public domain, per the linked Commons record | Cropped, resized, tinted and animated with location labels. |
-| 03:02.85–03:08.83 | [Flannan Isles: lighthouse and northern cliffs](https://commons.wikimedia.org/wiki/File:Flannan_Isles,_lighthouse_and_northern_cliffs_-_geograph.org.uk_-_3201966.jpg) | Chris Downer / Geograph, 2012 · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | Full photograph reproduced in a moving mount, resized without cropping. The photograph remains under its original licence. |
-| 03:18.77–03:21.98 | [Flannan Isles: approaching the eastern landing](https://commons.wikimedia.org/wiki/File:Flannan_Isles,_approaching_the_eastern_landing_-_geograph.org.uk_-_3206217.jpg) | Chris Downer / Geograph, 2012 · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | Full photograph reproduced in a moving mount, resized without cropping. The photograph remains under its original licence. |
+| 03:02.33–03:09.30 | [Admiralty Chart 3331, Flannan Isles (1903)](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_3331_Flannan_Isles,_Published_1903.jpg) | United Kingdom Hydrographic Office · [Public domain record](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_3331_Flannan_Isles,_Published_1903.jpg#Licensing) | Chart detail with animated markers, labels and camera movement. |
+| 05:20.68–05:29.90 | [Admiralty Chart 2386, Cape Wrath to the Flannan Isles (1898)](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2386_Scotland_N._Coast_Cape_Wrath_to_the_Flannan_Isles,_Published_1898.jpg) | United Kingdom Hydrographic Office · [Public domain record](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2386_Scotland_N._Coast_Cape_Wrath_to_the_Flannan_Isles,_Published_1898.jpg#Licensing) | Chart detail with animated markers, labels and camera movement. |
 
-Lettering includes [Barlow](https://github.com/google/fonts/tree/main/ofl/barlow) and [Caveat Brush](https://github.com/google/fonts/tree/main/ofl/caveatbrush), both under the SIL Open Font License, and Baskerville.
+Lettering uses [Anton](https://github.com/google/fonts/tree/main/ofl/anton), [Barlow](https://github.com/google/fonts/tree/main/ofl/barlow) and [Caveat Brush](https://github.com/google/fonts/tree/main/ofl/caveatbrush), all under the SIL Open Font License.
 
 ## Music
 
