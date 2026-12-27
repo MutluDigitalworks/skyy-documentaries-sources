@@ -10,6 +10,10 @@ Research sources and media credits for SKYY Documentaries, a Mutlu Digitalworks 
 - [5 Cute Animals With Giant Prehistoric Relatives](episodes/5-cute-animals-with-giant-prehistoric-relatives.md) — research, picture credits, music and sound effects with timestamps
 - [All episode source files](episodes/)
 
+## Channel sequences
+
+[Orbit opening and closing](episodes/channel-orbit.md) covers the Earth imagery, the music and the camera sound effect with timecodes and licensing links.
+
 ## Music and effects for the channel opening and closing
 
 These credits cover the owl opening (4.5 seconds) and closing card (10 seconds). Times start at zero in each clip. Select a recording to open its source.
