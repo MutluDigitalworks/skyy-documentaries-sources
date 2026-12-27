@@ -62,7 +62,13 @@ Time ranges refer to the sections that use each source.
 
 SKYY Documentaries created the animated scenes in Blender. The facilities and historical apparatus are reconstructions. The interior, wave paths, reaction sequences and detector views exaggerate size, time, brightness and colour to explain the physics. The data map is an illustration. The flight marker is a storytelling device.
 
-**04:04.600–04:16.000, 05:32.200–05:40.450, 08:14.950–08:25.500 and 08:43.050–08:51.000** · [Black Marble 2016, 3 km world map](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg), [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/). [Joshua Stevens used Suomi NPP VIIRS data supplied by Miguel Román, NASA GSFC](https://science.nasa.gov/earth/earth-observatory/night-light-maps-open-up-new-applications-90008/). Night lights were mapped onto the animated globe, relit and combined with simulated clouds and atmosphere. [NASA image guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). NASA does not sponsor or endorse this film.
+**04:04.283–04:16.267, 05:31.833–05:40.833, 08:14.533–08:25.833 and 08:42.617–08:51.000** · The following three maps are used in the revised Earth shots, including their dissolves. The animated lighting and cloud motion are illustrative. The maps come from different observation periods.
+
+- [Blue Marble Next Generation, August 2004](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/august/world.200408.3x5400x2700.jpg) · [Reto Stöckli, NASA Earth Observatory, NASA Goddard Space Flight Center](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/). The [base map](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/) supplies the land and ocean texture. The rendering adds directional sunlight, reflections and atmospheric scattering.
+- [Blue Marble 2002, global cloud map](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/cloud_combined_2048.jpg) · [Reto Stöckli, NASA Goddard Space Flight Center, with enhancements by Robert Simmon and data support from the MODIS teams](https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/). A separate cloud layer adds fine detail, motion and shadows.
+- [Black Marble 2016, 3 km world map](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg) · [Joshua Stevens, NASA Earth Observatory, using Suomi NPP VIIRS data supplied by Miguel Román, NASA Goddard Space Flight Center](https://science.nasa.gov/earth/earth-observatory/night-light-maps-open-up-new-applications-90008/). The [night lights](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/) illuminate the dark side of the globe as the camera approaches Japan.
+
+[NASA image guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) apply to all three maps. NASA does not sponsor or endorse this film.
 
 ## Channel sequences
 
@@ -70,7 +76,7 @@ SKYY Documentaries created the animated scenes in Blender. The facilities and hi
 
 ## Music and effects
 
-All recordings listed below are offered under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Each title links to the original recording. The adjacent link gives the artist’s or collection’s licence notice. The mix uses stereo placement, fades, filtering, level changes and ducking under narration. Sound effects in space are editorial cues.
+All recordings listed below are offered under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Each title links to the original recording. The adjacent link gives the artist’s or collection’s licence notice. The mix uses stereo placement, fades, filtering, level changes and ducking under narration. The revised mix briefly lowers the bed under quiet word endings. Sound effects in space are editorial cues.
 
 ### Score
 
